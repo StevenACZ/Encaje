@@ -1,89 +1,92 @@
-<p align="center"><img src="Assets/AppIcon.png" width="112" height="112" alt="Icono de Encaje"></p>
-<h1 align="center">Encaje</h1>
-<p align="center">Tu espacio, a tu manera.</p>
-<p align="center"><a href="README.md">English</a> · <strong>Español</strong></p>
 <p align="center">
-  <a href="https://github.com/StevenACZ/Encaje/releases/latest">Descargar para macOS</a> ·
-  <a href="CHANGELOG.md">Novedades</a> ·
-  <a href="https://github.com/StevenACZ/Encaje/issues">Reportar un problema</a>
+  <img src="docs/images/icon.png" width="128" height="128" alt="Icono de Encaje">
+</p>
+<h1 align="center">Encaje</h1>
+<p align="center">Las ventanas de tu Mac, en las zonas que tú dibujas.</p>
+<p align="center"><a href="README.md">English</a> &nbsp; <strong>Español</strong></p>
+<p align="center">
+  <a href="https://github.com/StevenACZ/Encaje/releases/latest"><img src="https://img.shields.io/github/v/release/StevenACZ/Encaje?label=versi%C3%B3n&color=2563eb" alt="Última versión"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-4b5563?logo=apple&logoColor=white" alt="macOS 14 o posterior">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-16a34a" alt="Licencia MIT"></a>
+  <a href="https://github.com/StevenACZ/Encaje"><img src="https://img.shields.io/github/stars/StevenACZ/Encaje?label=estrellas&color=f59e0b" alt="Estrellas en GitHub"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/StevenACZ/Encaje/releases/latest"><img src="https://img.shields.io/badge/Descargar_para_Mac-2563eb?style=for-the-badge&logo=apple&logoColor=white" alt="Descargar para Mac"></a>
+  <a href="https://encaje.stevenacz.com/es/"><img src="https://img.shields.io/badge/Sitio_web-4b5563?style=for-the-badge" alt="Sitio web"></a>
 </p>
 
-Encaje es un gestor de ventanas nativo para macOS y Apple Silicon. Dibuja tus
-propias zonas, asigna atajos y mueve ventanas entre monitores. No requiere cuenta.
+<p align="center">
+  <img src="docs/images/demo.webp" width="760" alt="Cuatro ventanas que van a sus zonas con los atajos de Encaje">
+</p>
 
-![Zonas de ventanas y atajos personalizables en Encaje](docs/images/zones.png)
+## Funciones
 
-## Qué puedes hacer
+- **Dibuja tus zonas:** arrastra sobre una cuadrícula para elegir dónde va cada ventana, o indica celdas exactas.
+- **Tus atajos:** combina Command, Option, Control y Shift con cualquier tecla.
+- **Varios monitores:** repite un atajo y la ventana sigue en el monitor de al lado.
+- **Espacios de trabajo:** guarda dónde están tus ventanas y devuelve a su lugar las que sigan abiertas.
+- **Movimiento suave:** las ventanas se deslizan a su sitio en una quinta de segundo. Puedes apagarlo.
+- **Pausa o excluye apps** cuando necesites esas teclas para otra cosa.
+- **Inglés y español:** sigue el idioma del sistema, o eliges uno en Preferencias.
 
-- Crear zonas arrastrando sobre una cuadrícula, con controles exactos de posición y tamaño.
-- Asignar atajos que combinen Command, Option, Control y Shift.
-- Deshacer y rehacer cambios de la cuadrícula, y comparar zonas con contornos de referencia.
-- Mover ventanas entre monitores vecinos repitiendo un atajo direccional.
-- Las ventanas se deslizan a su lugar en una quinta de segundo; puedes desactivarlo cuando
-  quieras y se mantiene apagado con Reducir movimiento.
-- Guardar espacios de trabajo y restaurar la posición de las ventanas abiertas que coincidan.
-- Pausar desde la barra de menús o excluir aplicaciones de los atajos.
-- Ajustar la separación entre ventanas (ninguna por defecto) y el inicio de sesión opcional,
-  con una guía nativa de Accesibilidad.
-- Cambiar al instante entre inglés, español y el idioma del sistema.
-- Recibir actualizaciones firmadas mediante Sparkle 2, con comprobaciones diarias
-  opcionales y una acción explícita para instalar.
+### Atajos de fábrica
+
+| Atajo | Zona |
+| --- | --- |
+| `Shift + Q`, `W`, `E` | Superior izquierda, área superior, superior derecha |
+| `Shift + A`, `S`, `D` | Izquierda, maximizar, derecha |
+| `Shift + Z`, `X`, `C` | Inferior izquierda, área inferior, inferior derecha |
+
+> **Ten en cuenta:** con Encaje activo, estos atajos reemplazan a esas mayúsculas: Shift + Q mueve una ventana en vez de escribir Q. Cámbialos, pausa Encaje o excluye las apps donde necesites esas teclas.
 
 ## Instalación
 
-Requiere **macOS 14 o posterior y un Mac con Apple Silicon**.
+Necesitas una Mac con Apple Silicon (M1 o posterior) y macOS 14 o posterior.
 
-1. Descarga el DMG más reciente desde [Releases](https://github.com/StevenACZ/Encaje/releases/latest).
-2. Arrastra Encaje a Aplicaciones y ábrelo.
-3. Sigue la guía para activar Encaje en Ajustes del Sistema → Privacidad y
-   seguridad → Accesibilidad. Reinicia Encaje si la guía lo solicita.
-4. Abre la configuración desde la barra de menús para personalizar zonas y atajos.
+**Descarga:** baja el DMG de la [última versión](https://github.com/StevenACZ/Encaje/releases/latest), ábrelo y arrastra Encaje a Aplicaciones. Está firmado y notarizado.
 
-**Los atajos predeterminados con Shift interceptan las letras mayúsculas
-correspondientes en otras aplicaciones.** Por ejemplo, Shift+Q mueve una ventana
-en vez de escribir Q. Cambia los atajos, pausa Encaje o excluye las aplicaciones
-donde necesites esas teclas.
+**Homebrew:**
 
-| Atajo predeterminado | Zona |
-| --- | --- |
-| Shift + Q / W / E | Superior izquierda / área superior / superior derecha |
-| Shift + A / S / D | Izquierda / maximizar / derecha |
-| Shift + Z / X / C | Inferior izquierda / área inferior / inferior derecha |
+```sh
+brew tap stevenacz/tap
+brew trust stevenacz/tap
+brew install --cask encaje
+```
 
-## A tu medida
+Encaje busca versiones nuevas en GitHub cada 30 minutos y cuando tu Mac despierta. Las instalas con un clic y puedes apagar la búsqueda en Preferencias.
 
-Arrastra sobre la cuadrícula de una zona para definir sus límites. Los controles
-de ajuste fino permiten indicar celdas exactas y elegir entre 1 y 64 filas y
-columnas. Command+Z deshace un cambio; Command+Shift+Z lo rehace. Las otras zonas
-pueden mostrarse como referencia sin modificar sus dimensiones guardadas.
+## Permisos
 
-Al repetir un atajo direccional, la ventana ocupa su zona y después continúa hacia
-un monitor vecino. Mantener la tecla pulsada no recorre los monitores de golpe;
-maximizar conserva el monitor actual. Cada aplicación puede imponer límites al
-tamaño de sus ventanas. Se omiten las ventanas minimizadas y a pantalla completa.
+- **Accesibilidad:** para mover ventanas y escuchar tus atajos. Una guía te lleva ahí la primera vez.
+- Nunca pide Grabación de pantalla, Micrófono, Acceso total al disco ni Automatización.
 
-Los espacios de trabajo restauran ventanas que ya están abiertas; no inician
-aplicaciones ni vuelven a abrir documentos. Las ventanas con título necesitan una
-coincidencia única. Los nombres personalizados y ajustes permanecen en tu Mac.
+## Privacidad
 
-## Privacidad y actualizaciones
+Sin analíticas y sin cuenta. Tus zonas, nombres y ajustes se quedan en tu Mac. La única conexión es la búsqueda de versiones en GitHub.
 
-Accesibilidad permite mover ventanas y gestionar atajos. Encaje no solicita
-Grabación de pantalla, Micrófono, Acceso total al disco ni Automatización. Consulta
-[seguridad y privacidad](SECURITY.md) para conocer el manejo de datos y cómo
-reportar vulnerabilidades.
+## Compilar desde el código
 
-Las versiones públicas pueden buscar actualizaciones diariamente si activas esa
-opción. La instalación requiere una acción tuya. Las compilaciones de desarrollo
-no reciben actualizaciones públicas.
+Necesitas Swift 6.
 
-## Desarrollo y contribuciones
+```sh
+git clone https://github.com/StevenACZ/Encaje.git
+cd Encaje
+swift test
+swift build -c release --product Encaje
+```
 
-Encaje utiliza Swift 6, SwiftPM, AppKit y SwiftUI, con Sparkle 2 para actualizarse.
-Consulta las guías de [desarrollo](docs/development.md),
-[validación](docs/validation.md), [contribuciones](CONTRIBUTING.md) y
-[publicación](docs/releasing.md), disponibles en inglés.
+`make install-dev` instala una copia firmada en `/Applications` y necesita una identidad Apple Development.
+
+## Más información
+
+- [Zonas, monitores y espacios de trabajo](docs/guide.es.md)
+- [Guía de desarrollo](docs/development.md) (en inglés)
+- [Validación](docs/validation.md) (en inglés)
+- [Lista de publicación](docs/releasing.md) (en inglés)
+- [Cambios](CHANGELOG.md), [contribuir](CONTRIBUTING.md) y [seguridad](SECURITY.md) (en inglés)
 
 ## Licencia
 
 [MIT](LICENSE)
+
+Los [avisos de terceros](THIRD_PARTY_NOTICES.md) cubren Sparkle y el controlador de actualizaciones adaptado (en inglés).

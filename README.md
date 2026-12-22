@@ -1,85 +1,90 @@
-<p align="center"><img src="Assets/AppIcon.png" width="112" height="112" alt="Encaje icon"></p>
-<h1 align="center">Encaje</h1>
-<p align="center">Your space, your way.</p>
-<p align="center"><strong>English</strong> · <a href="README.es.md">Español</a></p>
 <p align="center">
-  <a href="https://github.com/StevenACZ/Encaje/releases/latest">Download for macOS</a> ·
-  <a href="CHANGELOG.md">What's new</a> ·
-  <a href="https://github.com/StevenACZ/Encaje/issues">Report an issue</a>
+  <img src="docs/images/icon.png" width="128" height="128" alt="Encaje icon">
+</p>
+<h1 align="center">Encaje</h1>
+<p align="center">Your Mac windows, in the zones you draw.</p>
+<p align="center"><strong>English</strong> &nbsp; <a href="README.es.md">Español</a></p>
+<p align="center">
+  <a href="https://github.com/StevenACZ/Encaje/releases/latest"><img src="https://img.shields.io/github/v/release/StevenACZ/Encaje?label=release&color=2563eb" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-4b5563?logo=apple&logoColor=white" alt="macOS 14 or later">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-16a34a" alt="MIT license"></a>
+  <a href="https://github.com/StevenACZ/Encaje"><img src="https://img.shields.io/github/stars/StevenACZ/Encaje?label=stars&color=f59e0b" alt="GitHub stars"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/StevenACZ/Encaje/releases/latest"><img src="https://img.shields.io/badge/Download_for_Mac-2563eb?style=for-the-badge&logo=apple&logoColor=white" alt="Download for Mac"></a>
+  <a href="https://encaje.stevenacz.com/"><img src="https://img.shields.io/badge/Website-4b5563?style=for-the-badge" alt="Website"></a>
 </p>
 
-Encaje is a native macOS window manager for Apple Silicon. Draw your own window
-zones, assign shortcuts, and move windows between displays. No account is required.
+<p align="center">
+  <img src="docs/images/demo.webp" width="760" alt="Four windows moving into their zones with Encaje shortcuts">
+</p>
 
-![Custom window zones and shortcuts in Encaje](docs/images/zones.png)
+## Features
 
-## What it does
+- **Draw your zones:** drag on a grid to choose where each window goes, or set exact cells.
+- **Your shortcuts:** combine Command, Option, Control and Shift with any key.
+- **Several displays:** repeat a shortcut and the window continues on the next display.
+- **Workspaces:** save where your windows are and put the open ones back in place.
+- **Smooth movement:** windows glide into place in about a fifth of a second. You can turn it off.
+- **Pause or exclude apps** when you need those keys for something else.
+- **English and Spanish:** follows your system language, or pick one in Preferences.
 
-- Create custom zones by dragging on a grid, with exact position and size controls.
-- Assign shortcuts using Command, Option, Control and Shift combinations.
-- Undo and redo grid edits, and compare zones using selectable reference outlines.
-- Move windows between neighboring displays with repeated directional shortcuts.
-- Windows glide into place in about a fifth of a second; turn it off anytime, and it
-  stays off with Reduce Motion.
-- Save workspaces and restore the positions of matching open windows.
-- Pause from the menu bar or exclude individual apps from shortcuts.
-- Set window spacing (none by default) and optional launch at login, with native
-  Accessibility setup.
-- Switch instantly between English, Spanish and the system language.
-- Receive signed in-app updates through Sparkle 2, with optional daily checks and
-  an explicit action to install.
+### Default shortcuts
+
+| Shortcut | Zone |
+| --- | --- |
+| `Shift + Q`, `W`, `E` | Upper left, upper area, upper right |
+| `Shift + A`, `S`, `D` | Left, maximize, right |
+| `Shift + Z`, `X`, `C` | Lower left, lower area, lower right |
+
+> [!IMPORTANT]
+> While Encaje is on, these shortcuts replace the matching capital letters: Shift + Q moves a window instead of typing Q. Change them, pause Encaje or exclude the apps where you need those keys.
 
 ## Install
 
-Requires **macOS 14 or later and an Apple Silicon Mac**.
+You need an Apple Silicon Mac (M1 or later) with macOS 14 or later.
 
-1. Download the latest Encaje DMG from [Releases](https://github.com/StevenACZ/Encaje/releases/latest).
-2. Drag Encaje into Applications and open it.
-3. Follow the guide to enable Encaje in System Settings → Privacy & Security →
-   Accessibility. Restart Encaje if the guide asks you to.
-4. Open configuration from the menu bar to customize your zones and shortcuts.
+**Download:** get the DMG from the [latest release](https://github.com/StevenACZ/Encaje/releases/latest), open it and drag Encaje to Applications. It is signed and notarized.
 
-**The default Shift shortcuts consume their matching uppercase letters in other
-apps.** For example, Shift+Q moves a window instead of typing Q. Choose different
-shortcuts, pause Encaje, or exclude apps where you need those keys.
+**Homebrew:**
 
-| Default shortcut | Zone |
-| --- | --- |
-| Shift + Q / W / E | Upper left / upper area / upper right |
-| Shift + A / S / D | Left / maximize / right |
-| Shift + Z / X / C | Lower left / lower area / lower right |
+```sh
+brew tap stevenacz/tap
+brew trust stevenacz/tap
+brew install --cask encaje
+```
 
-## Make it yours
+Encaje looks for new versions on GitHub every 30 minutes and when your Mac wakes. You install them with one click, and you can turn the check off in Preferences.
 
-Drag across a zone's grid to choose its bounds. **Fine tune** exposes exact cell
-controls and grid resolution, from 1 to 64 rows and columns. Command+Z undoes a
-grid edit; Command+Shift+Z redoes it. **Other zones** adds reference outlines
-without changing saved geometry.
+## Permissions
 
-Repeated directional shortcuts place a window in its zone, then continue across a
-neighboring display. Holding a key does not race through displays; maximize stays
-on the current one. Apps can impose minimum or maximum window sizes. Fullscreen
-and minimized windows are skipped.
+- **Accessibility:** to move windows and listen to your shortcuts. A guide takes you there the first time.
+- It never asks for Screen Recording, Microphone, Full Disk Access or Automation.
 
-Workspaces restore matching windows that are already open; they do not launch apps
-or reopen documents. Named windows require a unique title match. Custom names and
-settings stay on your Mac.
+## Privacy
 
-## Privacy and updates
+No analytics and no account. Your zones, names and settings stay on your Mac. The only connection is the update check on GitHub.
 
-Accessibility lets Encaje move windows and handle shortcuts. It does not request
-Screen Recording, Microphone, Full Disk Access or Automation permission. See
-[Security and privacy](SECURITY.md) for data handling and vulnerability reporting.
+## Build from source
 
-Public builds can check for updates daily when enabled. Installing an update
-requires your action. Development builds do not consume public updates.
+You need Swift 6.
 
-## Build and contribute
+```sh
+git clone https://github.com/StevenACZ/Encaje.git
+cd Encaje
+swift test
+swift build -c release --product Encaje
+```
 
-Encaje uses Swift 6, SwiftPM, AppKit and SwiftUI, with Sparkle 2 for updates.
-See [development setup](docs/development.md), [validation](docs/validation.md)
-and [contributing](CONTRIBUTING.md). Release maintainers should follow the
-[release checklist](docs/releasing.md).
+`make install-dev` installs a signed copy in `/Applications` and needs an Apple Development identity.
+
+## Learn more
+
+- [Zones, displays and workspaces](docs/guide.md)
+- [Development guide](docs/development.md)
+- [Validation](docs/validation.md)
+- [Release checklist](docs/releasing.md)
+- [Changelog](CHANGELOG.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md)
 
 ## License
 
